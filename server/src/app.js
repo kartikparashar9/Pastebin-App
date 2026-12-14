@@ -13,7 +13,7 @@ app.use(helmet());
 // CORS configuration
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "https://pastebin1.netlify.app/",
+    origin: process.env.CLIENT_URL || "https://pastebin1.netlify.app",
     credentials: true,
   }),
 );
